@@ -1,0 +1,9 @@
+GOAL: The student splits an improper rational function by long division into a polynomial plus a proper fraction, then integrates it.
+DESCRIPTION: The integrand is the factored form of zz1/x + zz2/(x+const_1*const_2) + (x^aa + zz3*x^bb + const_3). A note says to use long division first. There are three algebraic boxes: the polynomial part (`ans1`), the remainder fraction (`ans2`), and the whole indefinite integral (`ans4`).
+STRUCTURE: The three boxes are shown together. `prt1` marks `ans1`, and also tests `ans2` but gives it no marks. `prt2` marks `ans4`. Follow-through from the earlier boxes was intended in `prt2`, but it does not work (see below).
+RANDOMIZATION: `aa` is drawn from 2 to 4, `bb` from 1 to 2, `const_1` and `const_2` from 1 to 5, and `const_3` from 1 to 4. The numerators `zz1`, `zz2`, `zz3` are nonzero integers from -7 to 7. `const_4` is drawn but unused.
+ANSWER TESTS: `ans1` must be AlgEquiv to the polynomial x^aa + zz3*x^bb + const_3. `ans2` is compared by AlgEquiv to the combined proper fraction `expr5`, but scores nothing either way. `ans4` uses the Int test with respect to x against the polynomial's antiderivative plus the two logarithms plus `c`.
+FEEDBACK: In `prt2`, a correct integral with no constant gets 0.5 and a message. The decomposed integrand given in place of its integral gets 0 and a message. Two nodes are meant to give 0.5 for correctly integrating the student's own wrong earlier answers, with or without the constant. The worked solution shows the division, the partial fractions, and the term-by-term integration.
+KEYWORDS: polynomial long division; partial fractions with linear factors; integrating polynomials and 1/(x+k); constant of integration, partial fractions, long division, improper rational function, polynomial part, remainder, logarithm, indefinite integral
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

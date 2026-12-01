@@ -1,0 +1,9 @@
+GOAL: For a sphere centred at the origin, the student finds the gradient, evaluates it at a point on the sphere, and writes the tangent plane and the normal line there.
+DESCRIPTION: The student is given x^2 + y^2 + z^2 = r^2 and a point on it, rewritten as F(x, y, z) = x^2 + y^2 + z^2 - r^2. Step 1: they enter the three partial derivatives. Step 2: they enter the three gradient components at the point. Step 3: they enter the tangent plane as an equation = 0. Step 4: they enter the normal line as a list [x(t), y(t), z(t)]. There are eight algebraic boxes in all.
+STRUCTURE: Eight boxes shown together, each with its own tree (`prt1` to `prt8`). The steps are guided by the text, but each is marked against its own key, not from the student's earlier answers.
+RANDOMIZATION: `point_x` is an integer from 1 to 5, `point_y` from -5 to -3, and `point_z` from 5 to 9. The radius squared is the sum of their squares, so the point is always on the sphere.
+ANSWER TESTS: The partials are 2x, 2y, 2z, by the Diff test. The gradient at the point is 2*x0, 2*y0, 2*z0. The tangent plane is 2x0(x - x0) + 2y0(y - y0) + 2z0(z - z0) = 0, by AlgEquiv on the equation. The normal line is [x0 + 2x0*t, y0 + 2y0*t, z0 + 2z0*t] as a list.
+FEEDBACK: For the partials, the trees catch integrating instead of differentiating and differentiating with respect to the wrong variable; all score 0. For steps 2 to 4, the mistake nodes are meant to catch a wrong substitution, a swapped plane, and giving one component instead of the line; they score 0 and some show the right answer as a hint. The worked solution goes through all four steps.
+KEYWORDS: partial derivatives; gradient vector; level surfaces; tangent plane from the gradient; parametric normal line, gradient, tangent plane, normal line, sphere, partial derivatives, level surface, multivariable calculus
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

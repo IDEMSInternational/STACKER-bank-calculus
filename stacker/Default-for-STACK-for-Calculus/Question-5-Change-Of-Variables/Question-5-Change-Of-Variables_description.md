@@ -1,0 +1,9 @@
+GOAL: The student pushes each edge of a parallelogram through x = (v-u)/2, y = (v+u)/2 to get lines of constant u or v, then places the corners of the new region.
+DESCRIPTION: The student is shown a sketch of a parallelogram R with four given vertices and the equations of its four edges. For each edge equation they type the transformed boundary, u = ... or v = ... (four algebraic boxes). Then they drag four points on a uv graph to the corners of the new region.
+STRUCTURE: The four boundary boxes (`ans1` to `ans4`) are independent, each marked by its own tree (`prt1` to `prt4`). The four dragged points (`ans5` to `ans8`, hidden inputs bound to the graph) are marked together by `prt5` as a set of corners, in any order. Everything is shown at once.
+RANDOMIZATION: `x_1` and `y_1` are integers from -3 to 3. The other vertices are fixed offsets of 3 and 6 from them, which makes R a square turned 45 degrees. The starting positions of the draggable points (`ax1` ... `ay4`) are random integers from -4 to 2.
+ANSWER TESTS: Boxes 1 to 4: the intercepts `y_intercept1` to `y_intercept4`, by algebraic equivalence. Points: the set {[`ta1`,`ta2`], [`ta3`,`ta2`], [`ta1`,`ta4`], [`ta3`,`ta4`]}, compared as a set (order free); the points snap to steps of 0.5.
+FEEDBACK: In each boundary box, the right value with the wrong sign gets 0 and a note about a sign slip ("sing" in the text). Penalty 0.1. The worked solution substitutes the transformation into each edge equation, solves for u or v, and draws the transformed rectangle.
+KEYWORDS: change of variables; transforming a region; equations of straight lines; regions for double integrals, change of variables, transformation, parallelogram, region, uv-plane, double integral, substitution
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

@@ -1,0 +1,9 @@
+GOAL: The student solves four logarithmic equations by combining logarithms and equating their arguments, one of them needing a change of base.
+DESCRIPTION: The student is told to give exact answers and solves four equations, each with one algebraic box (decimals not accepted): (a) ln(a1 - a2 x) = ln(-a3 x) for x; (b) log base b0 of (b3 n - b4) = log base b0 of (b6 - b5 n) for n; (c) ln c5 + ln(c4 - c3 x^2) = ln c6 for x; (d) d1/log_2(10) - log(x - d3) = log d2 for x, where log is base 10.
+STRUCTURE: Four independent parts shown together, each with its own tree (`prt1` to `prt4`).
+RANDOMIZATION: Every coefficient is a small random whole number, built so the answers are neat. (a) `a1` 2 to 10, `a2` 1 to 6, `a3` = `a2` + 1, so x = -`a1`. (b) `b0` 2 to 15, `b1` 2 to 10, `b2` 1 to 6, `b3` 1 to 6 not equal to `b1` or `b2`, `b5` 1 to 7, with `b4` and `b6` built so n = `b2`. (c) `c1` is a square from {0, 1, 4, 9, 16, 25}, `c2` 1 to 10, `c3` 1 to 7, `c5` 2 to 8, with `c4` and `c6` built so x^2 = `c1`. (d) `d1` 1 to 4, `d2` 21 to 55, `d3` 1 to 13, so x = 2^`d1`/`d2` + `d3`.
+ANSWER TESTS: All four use algebraic equivalence with the exact value: (a) `ta1` = -`a1`; (b) `ta2` = `b2`; (c) `ta3` = sqrt(`c1`), and `prt3` also gives full marks for -`ta3`, so either root earns 1; (d) `ta4` = 2^`d1`/`d2` + `d3`, any equivalent exact form.
+FEEDBACK: Each part gets 1 or 0 with no messages; penalty 0.1 per wrong try. The worked solution covers all four: equating the arguments in (a) and (b) (explaining the one-to-one property in (b)), combining the logs in (c) and giving x = ± the root (or x = 0 when `c1` is 0), and in (d) rewriting 1/log_2(10) as log 2 and solving.
+KEYWORDS: laws of logarithms; one-to-one property of logarithms; change of base; linear and quadratic equations, logarithmic equations, natural log, log base, change of base, solve for x, exact form
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

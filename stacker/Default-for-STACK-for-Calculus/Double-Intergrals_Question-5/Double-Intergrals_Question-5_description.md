@@ -1,0 +1,9 @@
+GOAL: The student computes a double integral of y*e^(y^2 - k*x) over a rectangle as an iterated integral, first in y by substitution, then in x.
+DESCRIPTION: The student is given the double integral of y*e^(y^2 - k*x) over R = [a, b] x [c, d], with a hint rewriting it as an integral in y then in x. Step 1: the inner integral in y from c to d, an expression in x (one algebraic box). Step 2: the value of the double integral to 2 decimal places (one box).
+STRUCTURE: Two boxes shown together, each with its own tree (`prt1`, `prt2`), one mark each. Step 2 builds on Step 1 in the working, but is marked against its own key.
+RANDOMIZATION: `lower_x` (a) is drawn from 0 to 3 and `upper_x` (b) is a + 1 to a + 3; `lower_y` (c) is drawn from 0 to 2 and `upper_y` (d) is the square root of an integer from c to c + 8; `coeff_x` (k) from 2 to 5. No condition keeps d above c.
+ANSWER TESTS: Step 1: e^(-k*x)*(e^(d^2) - e^(c^2))/2, any equivalent form. Step 2: the exact double integral rounded to 2 d.p., compared by algebraic equivalence, so only that 2 d.p. number is accepted.
+FEEDBACK: Step 1 has two mistake checks: an answer missing the k*x term in the exponent (0, with a message), and an antiderivative with a constant given instead of applying the limits (0.2, with a reminder that the integral is definite). Step 2 has a check for integrating in x both times (0.25). Penalty 0.1 per wrong try. The worked solution substitutes u = y^2 - k*x for the y integral and then integrates in x, ending with the exact value and its 2 d.p. value.
+KEYWORDS: iterated integrals over a rectangle; Fubini's theorem; u-substitution; integrals of exponentials; definite integrals; rounding to 2 d.p., double integral, iterated integral, rectangle, substitution, exponential, Fubini, inner integral
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

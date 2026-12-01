@@ -1,0 +1,9 @@
+GOAL: The student evaluates a double integral of c·xy + k over the first-quadrant quarter disc by switching to polar coordinates, one step at a time.
+DESCRIPTION: The student evaluates ∬_D (c·xy + k) dA, where D is the part of the disc x² + y² = R² in the first quadrant. A JSXGraph sketch shows the shaded quarter disc. Step 1 has four boxes for the limits θ1, θ2, r1, r2 (expected 0, π/2, 0, R). Step 2 has one box for the integrand in polar form, c·r²·cosθ·sinθ + k (without the extra r from dA). Step 3 has one box for the value of the integral, c·R⁴/8 + kπR²/4. All six boxes are algebraic.
+STRUCTURE: Six boxes are shown together. Each has its own tree (`prt1` to `prt6`) and is marked against its own fixed key. No part is marked from an earlier answer.
+RANDOMIZATION: `coef_xy` is an integer from 2 to 6, `constant` from 7 to 13 and `radius` from 1 to 5. `aa` and `bb` are drawn but never used.
+ANSWER TESTS: Every box uses AlgEquiv, so any equivalent form counts. `ans1` = 0, `ans2` = π/2 (in radians, so 90 is wrong), `ans3` = 0, `ans4` = `radius`, `ans5` = `expr` (c·r²·cosθ·sinθ + k, floats forbidden), `ans6` = `ta6`, the exact value of the integral.
+FEEDBACK: Only `prt4` has a mistake node. It is meant to catch giving R² instead of R ("failed to find the square root"), for 0 marks, but its key is `radius` itself. No other box gives feedback beyond right or wrong. Penalty 0.1. The worked solution states the limits with a note on the quadrant, writes the integral in polar form with the extra r, and does the r integration and then the θ integration.
+KEYWORDS: double integrals; polar coordinates; area element r dr dtheta; limits for a quarter disc; iterated integration, double integral, polar coordinates, quarter circle, first quadrant, change of variables, jacobian, iterated integral
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

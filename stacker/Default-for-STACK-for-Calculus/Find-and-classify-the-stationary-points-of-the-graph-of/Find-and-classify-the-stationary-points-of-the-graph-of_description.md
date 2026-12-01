@@ -1,0 +1,9 @@
+GOAL: The student locates and classifies the maximum, the minimum and the stationary point of inflection of the quintic f(x) = −ax⁵ + bx³ + c.
+DESCRIPTION: The student is given f(x) = −ax⁵ + bx³ + c and finds its stationary points. Each point is entered as a pair of boxes: the maximum (x, y), the minimum (x, y) and the stationary point of inflection (x, y). The maximum and minimum are numerical boxes, to 2 decimal places where appropriate. The inflection point is entered in algebraic boxes. The text says to type "none" if a kind is absent, but all three always exist.
+STRUCTURE: Six boxes are shown together, each with its own tree (`prt1` to `prt6`). None is marked from another answer.
+RANDOMIZATION: `aa` is one of 3, 6, 9, 12 and `bb` one of 5, 10, 15. `cc` is ±(1..15). The stationary points are at x = 0 and x = ±√(3b/(5a)).
+ANSWER TESTS: Maximum at x = √(3b/(5a)) and minimum at x = −√(3b/(5a)), with their y-values. Each value is right to 2 decimal places (NumDecPlaces 2); failing that, a node accepts an answer equivalent to the full-precision value, such as 1 when the value is 1.0. The inflection point is (0, c), any equivalent form, decimals refused.
+FEEDBACK: No mistakes are recognised and no part has feedback. The worked solution factors f′(x), lists the three roots, and classifies each with a sign table of f′ just before and after it. It then gives the coordinates of each point. The penalty is 0.1 per extra try.
+KEYWORDS: derivatives; stationary points; first derivative sign test; local maximum and minimum; stationary point of inflection; factoring polynomials, stationary points, critical points, maximum, minimum, point of inflection, first derivative test, polynomial
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

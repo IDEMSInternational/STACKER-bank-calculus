@@ -1,0 +1,9 @@
+GOAL: The student finds the tangent line to a curve a·xᵐ + b·yⁿ = k at a given point by implicit differentiation, in four guided steps.
+DESCRIPTION: The curve is a·xᵐ + b·yⁿ = k and the point is (x0, y0). Step 1 (`ans4`): differentiate implicitly and type the resulting equation, with dy/dx written as diff(y,x) (a hint shows how). Step 2 (`ans1`): y' in terms of x and y. Step 3 (`ans2`): the slope m at the point. Step 4 (`ans3`): the equation of the tangent line, y = m(x − x0) + y0. All four boxes are algebraic with floats forbidden.
+STRUCTURE: The four steps are shown together, each with its own tree. Each step is marked against its own key. `prt2` and `prt3` look at an earlier box in a mistake node.
+RANDOMIZATION: `coef_x` and `coef_y` are integers from 1 to 5. The exponents `aa` and `bb` are from 2 to 4, `lhs_question_func` from 2 to 5 and `x_point` from 2 to 5. `y_point` is −√s with s from 2 to 5. Nothing makes the point lie on the curve.
+ANSWER TESTS: All AlgEquiv. `ans4` against `ta4`, the equation f_x + f_y·dy/dx = 0 (dy/dx held as the noun 'diff(y,x)). `ans1` against −f_x/f_y. `ans2` against that value at the point. `ans3` against y = `ta2`·(x − x0) + y0.
+FEEDBACK: `prt4`: the derivative written without the dy/dx factor gets 0.5 and a message. `prt1`: solving the curve for y instead of y' (EqualComAss) gets 0 and a message. `prt2`: swapping the two coordinates on substitution gets 0 and a message, but the node tests `ans1`. `prt3`: a line built from the student's own slope gets 0.3, matched against `mistake1b`. Penalty 0.1. The worked solution goes through the chain rule, isolates dy/dx, substitutes the point, and writes and expands the line.
+KEYWORDS: implicit differentiation; chain rule; slope of a tangent; point-slope form of a line, implicit differentiation, tangent line, dy/dx, slope, chain rule, implicit curve, point-slope form
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

@@ -1,0 +1,9 @@
+GOAL: The student decides whether a two-variable rational function has a limit at a point by checking the denominator there, and if so finds the limit as the quotient of the numerator and denominator limits.
+DESCRIPTION: The student sees h(x,y) = (a x^2 y + b x y)/(5 x y^2 + c y) and a point (x0, y0), and is reminded that the limit of a quotient exists when the denominator's limit is not zero. Yes and No buttons answer whether the limit exists. Yes reveals three algebraic boxes: the limit of the numerator, the limit of the denominator, and the limit of h. The button writes true or false into a hidden box, `ans_yn1`.
+STRUCTURE: There are two trees. `prtyn1` marks the Yes/No choice. `prt1` marks the three boxes in a chain: the numerator first, then the denominator, then the quotient. The three boxes are shown only after Yes is clicked.
+RANDOMIZATION: `aa`, `bb` and `cc` are drawn from 1 to 5. The point coordinates `value_of_x` and `value_of_y` are drawn from -5 to 5, zero included.
+ANSWER TESTS: The Yes/No answer is true exactly when the denominator at the point, `ta_2`, is not 0. The three boxes expect the numerator's value `ta_1`, the denominator's value `ta_2`, and `ta_3` = `ta_1`/`ta_2`. All use algebraic equivalence.
+FEEDBACK: There is no feedback text and no worked solution, since the general feedback is empty. In `prt1`, a wrong numerator ends the tree with 0. A right numerator scores 1, and the later nodes subtract 0 when they are false, so the tree gives full marks even if the denominator and quotient are wrong. The penalty is 0.1 a try.
+KEYWORDS: limits in two variables; quotient rule for limits; continuity of polynomials, multivariable limit, two variables, quotient of limits, nonzero denominator, rational function, substitution
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

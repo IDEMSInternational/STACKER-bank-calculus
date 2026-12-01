@@ -1,0 +1,9 @@
+GOAL: The student finds the partial derivative of a three-variable rational function with respect to y3 by the quotient rule, then evaluates it at a point.
+DESCRIPTION: The student is given p(y1,y2,y3) = `aa`*y1^`nn`*y2^`mm`*y3^`ee`/(`bb`*y1 + `cc`*y2 + `dd`*y3). Step 1: type dp/dy3 (an algebraic box, with a note on how to type powers). Step 2: type its value at the point (`xx`, `yy`, `zz`), exact or correct to 2 decimal places.
+STRUCTURE: Two steps shown together. Step 2 is the Step 1 derivative evaluated at the point, but it is marked against the model value, not against the student's own derivative.
+RANDOMIZATION: `aa` is a nonzero integer from -9 to 9, `bb` from -5 to 5, `cc` from -7 to 7 and `dd` from -8 to 8 (all nonzero). The exponents are `nn` in 1..5, `mm` in 1..3 and `ee` in 1..4. The point has `xx` in -3..4, `yy` in -2..3 and `zz` in -5..5, all nonzero. Nothing stops the denominator from being zero at the point.
+ANSWER TESTS: Step 1: the quotient-rule derivative (numerator `ee`*`aa`*y1^`nn`*y2^`mm`*y3^(`ee`-1)*(denominator) - `dd`*`aa`*y1^`nn`*y2^`mm`*y3^`ee`, over the denominator squared). Any algebraically equivalent form is accepted. Step 2: the exact value is accepted by algebraic equivalence. If that fails, a decimal correct to exactly 2 decimal places also gets full marks.
+FEEDBACK: A correct 2-decimal answer in Step 2 gets the message "Well done for giving your answer correct to 2 decimal places". No mistakes are recognised. Penalty 0.1. The worked solution writes out the quotient rule with the pieces filled in, gives the derivative, then its value at the point.
+KEYWORDS: partial derivatives; quotient rule; evaluating a function at a point, partial derivative, quotient rule, three variables, evaluate at a point, multivariable calculus
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

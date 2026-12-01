@@ -1,0 +1,9 @@
+GOAL: The student states the domain and range of a quadratic as intervals, finding the minimum from the vertex.
+DESCRIPTION: The student is given a monic quadratic f(x) = x^2 + p*x + q and asked for its domain (a) and its range (b), each in one algebraic box written in STACK's interval syntax; a table shows how to type each kind of interval (cc(a,b), oo(a,b), co(a,b), oc(a,b), with inf for infinity).
+STRUCTURE: Two parts shown together, each with its own tree (`prt1` domain, `prt2` range), one mark each, independent.
+RANDOMIZATION: The quadratic is built as (x - r1)(x - r2) + c, with r1 and r2 each a signed integer of size 1 to 8 (`aa`, `bb` with random signs `pm1`, `pm2`) and `cc` from 1 to 8, then expanded. The vertex x-value `xv` is the midpoint of r1 and r2 and can be a half-integer; the minimum `yv` can be a fraction.
+ANSWER TESTS: (a) all real numbers, oo(-inf,inf). (b) the half-line from the minimum value upwards, closed at the minimum, co(yv,inf). Both by algebraic equivalence, so the interval must match with the right ends open or closed; floats are forbidden in (a).
+FEEDBACK: Each tree gives 1 or 0 with no mistake checks. A wrong domain gets an explanation that there are no restrictions and shows the answer; a wrong range gets a reminder to find the vertex by completing the square, calculus or the vertex formula, and that the range is [a, inf) from the minimum a. Penalty 0.1 per wrong try. The worked solution completes the square line by line (shown unsimplified) to find the vertex and the range.
+KEYWORDS: domain of a polynomial; range of a quadratic; vertex of a parabola; completing the square; interval notation, domain, range, quadratic, parabola, vertex, completing the square, interval notation, minimum value
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

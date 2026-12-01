@@ -1,0 +1,9 @@
+GOAL: The student finds the gradient of x^2 + y^2 + z^2, evaluates it at a point, and writes the tangent plane and the normal line there.
+DESCRIPTION: The student sees x^2 + y^2 + z^2 = c and a point (x1, y1, z1), with F(x,y,z) = x^2 + y^2 + z^2 given. In four steps they type: the three partial derivatives (2x, 2y, 2z); the three components at the point; the tangent plane expression grad_x (x - x1) + grad_y (y - y1) + grad_z (z - z1); and the normal line as a list [x1 + 2x1 t, y1 + 2y1 t, z1 + 2z1 t]. All are algebraic boxes, decimals not accepted.
+STRUCTURE: Eight boxes shown together, each with its own tree (`prt1` to `prt8`). Later boxes use the earlier results but are marked against fixed answers, not against what the student typed earlier.
+RANDOMIZATION: `point_x` is 1 to 5, `point_y` -5 to -3, `point_z` 5 to 9, and `constant` 30 to 34.
+ANSWER TESTS: The partial derivatives use the Diff test in the right variable against 2x, 2y, 2z; the rest use algebraic equivalence: the components 2`point_x`, 2`point_y`, 2`point_z`, the plane expression `tangent` (written as an expression, not an equation), and the list `normal`.
+FEEDBACK: Every box gets 1 or 0. For each partial derivative the tree recognises integrating instead of differentiating, and differentiating in the wrong variable, each with a message and 0. The trees for the components, plane and line each have a second node meant to catch a mistake, with a message or a hint, at 0. Penalty 0.1 per wrong try. The worked solution gives every step and the final answers.
+KEYWORDS: partial derivatives, gradient vector, tangent plane to a level surface, parametric normal line, tangent plane, normal line, gradient, partial derivatives, level surface, sphere, multivariable calculus
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

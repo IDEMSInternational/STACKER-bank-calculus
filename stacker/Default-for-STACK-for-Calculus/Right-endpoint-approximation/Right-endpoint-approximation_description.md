@@ -1,0 +1,9 @@
+GOAL: The student estimates the area under a simple function on [0,c] with right-endpoint sums for two numbers of subintervals, then finds the exact integral as the limit of the Riemann sum.
+DESCRIPTION: The function f(x) and the interval [0,`cc`] are given. (a) With n = `cc`: type Δx and the right-endpoint sum (numerical boxes). (b) With n = 2`cc`: type Δx and the sum correct to 2 decimal places. (c) Using the given formulas for the sums of j and j^2: type Δx = `cc`/n, x_j, f(x_j) and the sum for general n (algebraic boxes in n and j), then the limit, the exact integral.
+STRUCTURE: Nine boxes shown together, each with its own tree: `prt1a`, `prt1b`, `prt2a`, `prt2b`, then `prt1` to `prt5` for part (c). Each is marked against its own model answer, not from the student's earlier boxes.
+RANDOMIZATION: `cc` is an integer from 2 to 7, `aa` from 0 to 5, `bb` from 1 to 5 and `var1` 1 or 2. The function `funct` is one of x^`var1`, (x+`aa`)(x+`bb`) - `bb` expanded, x^`var1` + `bb`x + `bb`, `bb`x + `aa` or x/`bb`.
+ANSWER TESTS: (a) Δx = 1; sum = f(1) + ... + f(`cc`), by equivalence (exact, decimals not allowed). (b) Δx = 1/2; the sum of 0.5 f(j/2) for j = 1..2`cc`, which must be correct and written with exactly 2 decimal places. (c) `cc`/n, `cc`j/n, f(`cc`j/n) and the sum for general n, by equivalence; the limit is the exact integral from 0 to `cc`.
+FEEDBACK: Each box scores 1 or 0, with no particular mistakes recognised. Penalty 0.1. The worked solution computes each sum, then builds the general Riemann sum and takes its limit.
+KEYWORDS: Riemann sums; right-endpoint approximation; sums of j and j squared; limits as n grows; definite integrals, Riemann sum, right endpoint, area under curve, partitions, sigma notation, limit of sums, definite integral
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

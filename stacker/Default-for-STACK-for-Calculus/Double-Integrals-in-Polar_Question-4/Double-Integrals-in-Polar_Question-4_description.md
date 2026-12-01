@@ -1,0 +1,9 @@
+GOAL: The student finds the area inside one polar curve and outside another by solving for where they meet, setting the angle limits and integrating r dr dθ.
+DESCRIPTION: The student is given the curves r1 = a + 2 sin(θ) and r2 = b - sin(θ), with a JSXGraph sketch shading the region inside r1 and outside r2 and marking the intersections α and β. Steps: set r1 = r2 and enter sin(θ) (one box); α to 2 decimal places (one box); β = π - α to 2 decimal places (one box); then the area, the integral from α to β of the integral from r2 to r1 of r dr dθ, to 2 decimal places (one box).
+STRUCTURE: Four boxes shown together, each with its own tree (`prt1` to `prt4`), one mark each, every box marked against its own key with no follow-through.
+RANDOMIZATION: `aa` (a) is drawn from 4 to 10 and `bb` (b) from max(2, a - 2) to a - 1, so b is 1 or 2 less than a and sin(θ) at the intersections is -1/3 or -2/3.
+ANSWER TESTS: sin(θ) = (b - a)/3, any equivalent form. α = arcsin((b - a)/3), a negative angle, rounded to 2 d.p.; β = π - α computed from the rounded α and rounded to 2 d.p.; the area, the integral of (r1^2 - r2^2)/2 from α to β, rounded to 2 d.p. The rounded values are compared by algebraic equivalence, so only that 2 d.p. number is accepted.
+FEEDBACK: α given without its minus sign gets 0.5, with a reminder that sine is negative in the fourth quadrant. β computed as π + α gets 0 and is reminded to take π - α. An area with the limits swapped (the negative of the area) gets 0.5. Penalty 0.1 per wrong try. The worked solution repeats the sketch, solves for sin(θ), α and β, then does the r and θ integrations to the area.
+KEYWORDS: polar curves; intersection of polar curves; inverse sine; polar area element; double integrals; rounding to 2 d.p., polar area, double integral, area between polar curves, intersection angles, arcsine, limits of integration
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

@@ -1,0 +1,9 @@
+GOAL: The student evaluates a double integral over the third-quadrant part of a ring by changing to polar coordinates.
+DESCRIPTION: The student is asked to evaluate the double integral of y^2 + k*x over D, the part of the third quadrant between x^2 + y^2 = 1 and x^2 + y^2 = 9, shown in a JSXGraph sketch with the region shaded. In guided steps the student enters the angle limits (between 0 and 2π) and the radius limits (four boxes), the integrand rewritten in r and θ (one box), and the value of the integral to 2 decimal places (one box).
+STRUCTURE: Six boxes shown together, each with its own tree (`prt1` to `prt6`), one mark each, every box marked against its own key with no follow-through.
+RANDOMIZATION: Only `coeff_3` (k) is drawn, from 3 to 5; the region is fixed.
+ANSWER TESTS: Angle limits π and 3π/2, radius limits 1 and 3, each by algebraic equivalence. Integrand: r^2*sin(θ)^2 + k*r*cos(θ), any equivalent form. Integral: 5π - 26k/3 rounded to 2 decimal places (-10.29, -18.96 or -27.63), by algebraic equivalence, so only that exact 2 d.p. number is accepted; more decimals or the exact form are marked wrong.
+FEEDBACK: Recognised mistakes, for 0: the Cartesian integrand copied back unchanged in the integrand box; a "differentiated instead of integrated" check in the value box. `prt2` has a check that shows the expected upper angle as a hint. Penalty 0.1 per wrong try. The worked solution gives the limits, the polar integrand, then the r integration, the identity sin^2 θ = (1 - cos 2θ)/2, the θ integration, and 5π - 26k/3 to 2 d.p.
+KEYWORDS: polar coordinates; area element r dr dtheta; limits for an annular sector; iterated integrals; double-angle identity for sine squared, double integral, polar coordinates, annulus, ring, third quadrant, limits of integration, iterated integral
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

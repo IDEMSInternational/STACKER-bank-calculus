@@ -1,0 +1,9 @@
+GOAL: Find the tangent plane and the normal line to an implicit surface at a given point, using the gradient.
+DESCRIPTION: The student is given the surface x^p y^q = -a z e^(x+y) - b (p, q, a, b drawn at random) and a point (c, -c, d) on it. They type the tangent plane as an equation in one box, then the normal line as three components in three boxes, written inside angle brackets. All four boxes are algebraic.
+STRUCTURE: Four parts on one screen, each with its own tree (`prt1` for the plane, `prt2` to `prt4` for the x, y and z components of the line). No part is marked from another part's answer.
+RANDOMIZATION: `a1` is an integer from -7 to -1, `power_x` and `power_y` are integers from 1 to 3, `c1` and `c3` are integers from 1 to 4. The point is (`c1`, -`c1`, `c3`), so e^(x+y) = 1 there, and the constant `a2` is chosen so that the point lies on the surface.
+ANSWER TESTS: Plane: the expanded equation t1(x-c1)+t2(y-c2)+t3(z-c3)=0 built from the gradient at the point, any algebraically equivalent equation (AlgEquiv). Line: c1+t1*t, c2+t2*t, c3+t3*t, each in any equivalent form, with the gradient as the direction and t as the parameter.
+FEEDBACK: Plane: swapping the x and y values of the point when evaluating the gradient gets 0 with a message saying so. Each line component: entering another component (for example the y one in the x box) gets 0 with a message naming the mix-up. A worked solution gives the partial derivatives, the gradient at the point, the plane and the line.
+KEYWORDS: partial derivatives; product and exponential rules; gradient vector; tangent plane equation; parametric normal line, tangent plane, normal line, gradient, implicit surface, partial derivatives, exponential, multivariable calculus
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->

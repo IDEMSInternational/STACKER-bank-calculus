@@ -1,0 +1,9 @@
+GOAL: The student uses implicit partial differentiation to find dz/dx and dz/dy when z(x,y) is defined by an equation in x, y and z, once for a polynomial equation and once for a trigonometric one.
+DESCRIPTION: The student assumes z = z(x,y) and is given two equations: (a) `aa`*x^3*z^2 + `bb`*x*y^5*z = `cc`*x^2 + `dd`*y^3 and (b) `aa`*x^2*sin(`bb`*y + `cc`*z) = `ff` + `dd`*y*cos(`ee`*z*x). For each one they type dz/dx and dz/dy in terms of x, y and z. That makes four algebraic boxes (wider than in the other version of this question).
+STRUCTURE: Two parts shown together, each with two independent boxes (`ans1`, `ans2`; `ans3`, `ans4`), each marked by its own tree (`prt1` to `prt4`). No box depends on another.
+RANDOMIZATION: `aa`, `bb`, `cc`, `dd`, `ff` are nonzero integers from -5 to 5 and `ee` a nonzero integer from -7 to 7, shared by both equations.
+ANSWER TESTS: (a) dz/dx = (2`cc`x - 3`aa`x^2z^2 - `bb`y^5z)/(2`aa`x^3z + `bb`xy^5) and dz/dy = (3`dd`y^2 - 5`bb`xy^4z)/(2`aa`x^3z + `bb`xy^5). (b) dz/dx = -(2`aa`x sin(`bb`y+`cc`z) + `dd``ee`yz sin(`ee`zx))/(`dd``ee`xy sin(`ee`zx) + `aa``cc`x^2cos(`bb`y+`cc`z)), and dz/dy = (`dd`cos(`ee`zx) - `aa``bb`x^2cos(`bb`y+`cc`z)) over the same denominator. `prt2` uses the Diff test with variable y; the other trees name no test and appear to use algebraic equivalence. Any equivalent form is accepted. Decimals are not allowed.
+FEEDBACK: Each box scores 1 or 0, with no particular mistakes recognised. Penalty 0.1. The worked solution has a table of derivative rules, then differentiates both sides of each equation, collects the dz terms and solves for them.
+KEYWORDS: partial derivatives; implicit differentiation; chain rule; product rule; derivatives of sine and cosine, implicit partial differentiation, partial derivative, implicit function, z(x,y), chain rule, multivariable calculus
+
+<!-- written from the question by Claude Opus, 2026-11-28; edit it and the build keeps your text -->
